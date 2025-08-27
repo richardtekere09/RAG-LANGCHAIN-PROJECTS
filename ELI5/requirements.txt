@@ -1,0 +1,14 @@
+langgraph
+langgraph-sdk
+langgraph-checkpoint-sqlite
+langsmith
+langchain-community
+langchain-core
+groq
+langchain-groq
+notebook
+tavily-python
+wikipedia
+python-dotenv
+chromadb
+pandas
